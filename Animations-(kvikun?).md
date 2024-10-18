@@ -1,5 +1,3 @@
-# Animations (kvikun?)
-
 Hægt er að animate-a gröfin með því að kalla á ```animate``` fallið. Fallið tekur inn tvær stillingar, ```type``` og ```duration```. ```type``` segir til um tegund á animation og ```duration``` lengd hennar í sekúndum.
 
 ```javascript
