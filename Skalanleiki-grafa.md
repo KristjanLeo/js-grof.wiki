@@ -1,7 +1,6 @@
-# Skalanleiki grafa
 Til eru nokkrar stillingar sem segja til um stærð hlutana á grafinu. Tvær þeirra hafa að gera með skalanleika.
 
-## ```dynamicFontSize```
+# ```dynamicFontSize```
 Stillingin ```dynamicFontSize``` segir til um hvort að leturstærð grafsins eigi að skalast skv. vídd canvas nóðunar. Þegar leturstærðin er reiknuð er miðað við stillingarnar ```dynamicFontSizeCenter``` og ```fontSize```.
 
 ```
@@ -18,7 +17,7 @@ dynamicFontSizeCenter = 400
 fontSize = 10
 ```
 
-## ```resizeListener```
+# ```resizeListener```
 
 Stillingin ```resizeListener``` er ekki kveikt sjálfkrafa en hægt er að kveikja á henni með
 
