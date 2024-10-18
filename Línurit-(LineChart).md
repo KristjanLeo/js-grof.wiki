@@ -1,4 +1,4 @@
-Línuritin geta birt bæði punkta og línur milli hnita. Ásarnir eru skalaðir sjálfkrafa og eru þau því mjög þægileg í notkun.
+Línuritin geta birt bæði punkta (á hnitum) og línur (milli hnita). Ásarnir geta skalast sjálfkrafa og eru þau því mjög þægileg í notkun.
 
 # Dæmi
 ```javascript
