@@ -1,4 +1,4 @@
-Fyrirfram eru skilgreindir nokkrir fastar í ```CHART_CONSTANTS```. Þessa fasta er hægt að stilla og eiga þeir þá við öll gröfin sem teiknuð eru á síðunni eftir að þeim er breytt. T.d. ef breytt væri
+Fyrirfram eru skilgreindir nokkrir fastar í ```CHART_CONSTANTS```. Þessa fasta er hægt að stilla og eiga þeir þá við öll gröfin sem teiknuð eru eftir að þeim er breytt. T.d. ef breytt væri
 
 ```javascript
 CHART_CONSTANTS.FONT_SIZE = 12;
